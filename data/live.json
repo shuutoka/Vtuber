@@ -1,349 +1,105 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T11:28:18.050Z",
+  "updatedAt": "2026-12-16T05:11:19.357Z",
   "status": "ok",
   "streams": [
     {
-      "id": "318665632355",
-      "login": "keola",
-      "name": "Keola",
-      "title": "『🍎DROPS🍏』MAMAN JE PASSE A LA TÉLÉ ! // 🔍 // ❗mute ❗rpn❗kofi",
-      "category": "Silver Palace",
-      "categoryId": "1673502163",
-      "viewers": 208,
+      "id": "318673316708",
+      "login": "dreamia",
+      "name": "Dreamia",
+      "title": "🌸 [FR-DROPS] 🌸 | 🚨 JE ME ANIIMO POUR LE RESET HEBDOMADAIRE (NEXUS, PRISMANA) + CHASSE AUX OEUFS ? 🔥 #AniimoCreator | 🩷 !commandes 🩷",
+      "category": "Aniimo",
+      "categoryId": "1267582829",
+      "viewers": 103,
       "language": "fr",
       "tags": [
-        "Vtuber",
-        "VtuberFR",
-        "Redpanda",
-        "Chıll",
-        "cute",
-        "Mute",
         "Français",
-        "FR",
-        "ASMR",
-        "SilverPalace"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_keola-640x360.jpg",
-      "startedAt": "2026-12-15T05:47:11Z"
-    },
-    {
-      "id": "318666475491",
-      "login": "laloupissenlit",
-      "name": "LalouPissenlit",
-      "title": "🔆〖Silver Palace〗🔍 Lalou en Détective !!  Mon cerveau va saturer... 🍀 | !clip  !rs  !don  !lurk  !discord",
-      "category": "Just Chatting",
-      "categoryId": "509658",
-      "viewers": 69,
-      "language": "fr",
-      "tags": [
-        "Vtuber",
-        "francais",
         "gaming",
-        "girl",
-        "funny",
-        "dynamique",
-        "énergique",
-        "AAAAAAAAAAAAAAAAAAAAAAAAA",
-        "Français",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_laloupissenlit-640x360.jpg",
-      "startedAt": "2026-12-15T10:30:20Z"
-    },
-    {
-      "id": "318665494116",
-      "login": "askemys",
-      "name": "Askemys",
-      "title": "[FR/DROPS] DECEMBRETHON || ✧ JOUR 15 ✧ || @Askemys -> #TennoCreate !love !aventurede0",
-      "category": "Petit Planet",
-      "categoryId": "2110853464",
-      "viewers": 65,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "TennoCreate",
         "Vtuber",
-        "Art",
-        "Wakfu",
-        "Warframe",
-        "dofus",
+        "Streamrunners",
+        "Femme",
+        "Friendly",
+        "feur",
+        "papayou",
+        "sixseven",
         "DropsActivés"
       ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_askemys-640x360.jpg",
-      "startedAt": "2026-12-15T08:53:55Z"
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dreamia-640x360.jpg",
+      "startedAt": "2026-12-16T04:29:04Z"
     },
     {
-      "id": "318665978852",
-      "login": "lechatencostume",
-      "name": "LeChatEnCostume",
-      "title": "DROPS- RICHE : J'emploie 120% de mon cerveau pour améliorer le build - Build ARMANAGEDDON PoE2 FR 1.0 Leaguestart",
-      "category": "Path of Exile 2",
-      "categoryId": "1702520304",
-      "viewers": 55,
+      "id": "321689312348",
+      "login": "greedygabe",
+      "name": "GreedyGabe",
+      "title": "[QC/FR/EN/+18] 💀 Oui je suis accro à ce jeu 💀   !discord !lurk",
+      "category": "Queen's Domain",
+      "categoryId": "1934479857",
+      "viewers": 25,
       "language": "fr",
       "tags": [
         "Français",
         "Vtuber",
-        "vtuberfr",
-        "TheoryCrafter",
-        "BeginnerFriendly",
-        "InteragitAvecLeTchat",
-        "DATASTACKER",
-        "JESUISUNCHATAVECUNCOSTUME",
-        "RépondAuxQuestions",
-        "RépondAuxDébutants"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lechatencostume-640x360.jpg",
-      "startedAt": "2026-12-15T10:56:58Z"
-    },
-    {
-      "id": "319754604261",
-      "login": "myscha_",
-      "name": "Myscha_",
-      "title": "[89] Bijouterie : finitions en argent || !RS !shop !music",
-      "category": "Makers & Crafting",
-      "categoryId": "509673",
-      "viewers": 43,
-      "language": "fr",
-      "tags": [
-        "chill",
-        "art",
-        "craft",
-        "Français",
-        "pngtuber",
-        "bijouterie",
-        "jewelry",
-        "artisanat",
-        "Vtuber",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_myscha_-640x360.jpg",
-      "startedAt": "2026-12-15T10:01:43Z"
-    },
-    {
-      "id": "318666567011",
-      "login": "aelestyah",
-      "name": "aelestyah",
-      "title": "On taff à balle!| !link !vgen !lore",
-      "category": "Art",
-      "categoryId": "509660",
-      "viewers": 42,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "art",
-        "GIFtuber",
-        "Vtuber",
-        "CommissionsOpen",
-        "DarkFantasy",
-        "Rediffusion",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aelestyah-640x360.jpg",
-      "startedAt": "2026-12-15T10:50:29Z"
-    },
-    {
-      "id": "318666222947",
-      "login": "hana_momiji",
-      "name": "Hana_Momiji",
-      "title": "[COWORKING STREAM] Le stream où on travaille vraiment askip !vgen",
-      "category": "Co-working & Studying",
-      "categoryId": "1599346425",
-      "viewers": 40,
-      "language": "fr",
-      "tags": [
-        "French",
-        "Français",
-        "vtuber",
-        "vtuberfr",
-        "dumbtuber",
-        "LeCafé",
         "English",
-        "TDAH",
-        "DropsActivés"
+        "Ｖｔｕｂｅｒ",
+        "SafeSpace",
+        "horrorgames",
+        "vtuberfr"
       ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hana_momiji-640x360.jpg",
-      "startedAt": "2026-12-15T09:26:34Z"
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_greedygabe-640x360.jpg",
+      "startedAt": "2026-12-16T00:31:33Z"
     },
     {
-      "id": "318665053540",
-      "login": "abeegail__",
-      "name": "abeegail__",
-      "title": "[VT]・CHILL [DROPS✅] 🐝La matinale ・On aurait pas une petite routine nous ? + farm. 🌿     !discord !lurk",
-      "category": "Petit Planet",
-      "categoryId": "2110853464",
-      "viewers": 36,
-      "language": "fr",
-      "tags": [
-        "chill",
-        "simulation",
-        "Français",
-        "vtuberfr",
-        "safeplace",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_abeegail__-640x360.jpg",
-      "startedAt": "2026-12-15T06:01:38Z"
-    },
-    {
-      "id": "319624008295",
-      "login": "layunara",
-      "name": "Layunara",
-      "title": "[+18] Pas mal les bzezs. || !commission !discord !lurk",
-      "category": "Art",
-      "categoryId": "509660",
-      "viewers": 30,
-      "language": "fr",
-      "tags": [
-        "art",
-        "vtuberfr",
-        "Français",
-        "Vtuber",
-        "reaction",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_layunara-640x360.jpg",
-      "startedAt": "2026-12-15T10:30:34Z"
-    },
-    {
-      "id": "318665532900",
-      "login": "lyfa__",
-      "name": "Lyfa__",
-      "title": ".𐐪𐑂. DROPS | ✦ ETERNITY PEAK - Ranked chill ♡ | ✦ !checkin !discord !emotes !drops",
-      "category": "Marvel Rivals",
-      "categoryId": "1264310518",
-      "viewers": 29,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "Ranked",
-        "chill",
-        "DropActivés",
-        "girl",
-        "safeplace",
-        "vtuberfr",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lyfa__-640x360.jpg",
-      "startedAt": "2026-12-15T09:03:31Z"
-    },
-    {
-      "id": "318609679202",
-      "login": "yukurowa",
-      "name": "Yukurowa",
-      "title": "[+18] FR/EN On fete l'annive de la chaine tous ensemble ?! !lurk !discord",
-      "category": "Overwatch",
-      "categoryId": "515025",
-      "viewers": 22,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "girl",
-        "Vtuber",
-        "vtuberfr",
-        "chill",
-        "cat",
-        "safeplace",
-        "minecraft",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yukurowa-640x360.jpg",
-      "startedAt": "2026-12-15T07:55:29Z"
-    },
-    {
-      "id": "318609697634",
-      "login": "lyra_elle",
-      "name": "Lyra_elle",
-      "title": "Gacha Day | Enquêtes et complots dans la ville | Silver Palace | Épisode 1",
-      "category": "Silver Palace",
-      "categoryId": "1673502163",
-      "viewers": 18,
-      "language": "fr",
-      "tags": [
-        "vtuber",
-        "Français",
-        "chill",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lyra_elle-640x360.jpg",
-      "startedAt": "2026-12-15T08:01:22Z"
-    },
-    {
-      "id": "319754234085",
-      "login": "athemosvt",
-      "name": "AthemosVT",
-      "title": "Les monstres ne me font pas peur! 💪 !merch !discord !lurk !réseaux",
-      "category": "The Legend of Zelda: The Minish Cap",
-      "categoryId": "5635",
-      "viewers": 16,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "vtuberfr",
-        "chill",
-        "safeplace",
-        "Cozy"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_athemosvt-640x360.jpg",
-      "startedAt": "2026-12-15T08:59:16Z"
-    },
-    {
-      "id": "318665526884",
-      "login": "zaitendo",
-      "name": "ZaiTendo",
-      "title": "[FR/EN]⋆˙⟡ Morning Chat & Art Brunch ! Let's get this work done ~✨✍️⟡˙⋆ | !discord !checkin",
-      "category": "Art",
-      "categoryId": "509660",
-      "viewers": 16,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "vtuber",
-        "VTuberFR",
-        "chill",
-        "karaoke",
-        "singer",
-        "vsinger",
-        "Rediffusion",
-        "CoWorking",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zaitendo-640x360.jpg",
-      "startedAt": "2026-12-15T09:01:36Z"
-    },
-    {
-      "id": "318666081251",
-      "login": "datdamnsable",
-      "name": "DatDamnSable",
-      "title": "ça te dit une boisson chaude ? Viens te poser et discuter <3",
+      "id": "318670519268",
+      "login": "iwakyu_",
+      "name": "Iwakyu_",
+      "title": "LA REINE IWA ? | !of !discord !epic !axly !don",
       "category": "Just Chatting",
       "categoryId": "509658",
-      "viewers": 16,
+      "viewers": 20,
+      "language": "fr",
+      "tags": [
+        "vtuberfr",
+        "English",
+        "Français",
+        "vtuber",
+        "fr",
+        "FriendlyPlace",
+        "NESTCEPAS",
+        "Ruines",
+        "DropsActivés"
+      ],
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_iwakyu_-640x360.jpg",
+      "startedAt": "2026-12-15T20:06:46Z"
+    },
+    {
+      "id": "318672256996",
+      "login": "star_phoenix__",
+      "name": "star_phoenix__",
+      "title": "🌙 Fr ~ Vtuber✨ ✨{icy MODEL} envent des neige avec @hweither ✨!discord",
+      "category": "Dead by Daylight",
+      "categoryId": "491487",
+      "viewers": 15,
       "language": "fr",
       "tags": [
         "Français",
-        "Vtuber",
+        "safeplace",
         "chill",
-        "discussion",
-        "girl",
-        "deadbydaylight",
-        "survie",
-        "gaming",
-        "horreur",
+        "Vtuber",
+        "vtuberfr",
+        "FRVtubers",
         "DropsActivés"
       ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_datdamnsable-640x360.jpg",
-      "startedAt": "2026-12-15T08:47:54Z"
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_star_phoenix__-640x360.jpg",
+      "startedAt": "2026-12-15T22:55:32Z"
     },
     {
-      "id": "318594519906",
+      "id": "318612303330",
       "login": "aikamorii",
       "name": "AikaMorii",
-      "title": "💀KMS-ATHON💀[DAY 66] MIMIR TIME SILVR PALACE 12H DAY 2 | !kmsathon",
+      "title": "💀KMS-ATHON💀[DAY 67] MIMIR TIME | !kmsathon",
       "category": "I'm Only Sleeping",
       "categoryId": "498592",
-      "viewers": 15,
+      "viewers": 12,
       "language": "fr",
       "tags": [
         "vtuber",
@@ -354,1024 +110,287 @@
         "Rediffusion"
       ],
       "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aikamorii-640x360.jpg",
-      "startedAt": "2026-12-13T15:22:32Z"
+      "startedAt": "2026-12-15T15:24:05Z"
     },
     {
-      "id": "318610370530",
-      "login": "narosaka",
-      "name": "Narosaka",
-      "title": "🔴 [4ANS JOUR1] MIAM MIAM REACT PUIS ON JOUE !",
+      "id": "318671495140",
+      "login": "oujifarg",
+      "name": "Oujifarg",
+      "title": "Naruto react✅ ^. .^₎Ⳋ",
       "category": "Just Chatting",
       "categoryId": "509658",
-      "viewers": 15,
+      "viewers": 9,
       "language": "fr",
       "tags": [
-        "Français",
         "English",
-        "safeplace",
-        "wholesome",
-        "vtuberfr",
+        "日本語",
+        "Français",
+        "VR",
+        "Vtuber",
+        "riot",
+        "valorant",
+        "Roblox",
         "DropsActivés"
       ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_narosaka-640x360.jpg",
-      "startedAt": "2026-12-15T11:03:15Z"
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_oujifarg-640x360.jpg",
+      "startedAt": "2026-12-15T21:27:53Z"
     },
     {
-      "id": "319623491175",
-      "login": "miuzera",
-      "name": "Miuzera",
-      "title": "🤿 | GAMERS À COEUR - Jour 2 | #GamersACoeur | !GAC !GF !don !goals",
-      "category": "Special Events",
-      "categoryId": "509663",
-      "viewers": 13,
+      "id": "318673416547",
+      "login": "puru_kirby",
+      "name": "puru_kirby",
+      "title": "🟣 𝔾𝕋𝔸 𝕍𝕀 | 🌴 VICE CITY NOUS ATTEND ! 🌴| !return !discord !warning",
+      "category": "Grand Theft Auto VI",
+      "categoryId": "1867279146",
+      "viewers": 9,
       "language": "fr",
       "tags": [
-        "Français",
-        "Vtuber",
+        "vtuber",
         "vtuberfr",
-        "multigaming",
-        "DropsActivés",
-        "GamersACoeur"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miuzera-640x360.jpg",
-      "startedAt": "2026-12-15T09:03:24Z"
-    },
-    {
-      "id": "318665907300",
-      "login": "sheryelle",
-      "name": "Sheryelle",
-      "title": "[Donathon][Vtuber] Shenathon J11 /Bagaaaaare !❗dons ❗boutique  ❗bunny❗discord ❗vgen",
-      "category": "Special Events",
-      "categoryId": "509663",
-      "viewers": 12,
-      "language": "fr",
-      "tags": [
-        "Vtuber",
-        "Français",
-        "Elle",
-        "Rabbit",
-        "LGBTQAFriendly",
-        "VGen",
-        "donathon",
-        "ResidentEvill"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sheryelle-640x360.jpg",
-      "startedAt": "2026-12-15T10:39:43Z"
-    },
-    {
-      "id": "318666042211",
-      "login": "hagosan",
-      "name": "Hagosan",
-      "title": "Ce matin on se balade sur des petites découvertes ☕🎮  !commandes",
-      "category": "Mini Monuments",
-      "categoryId": "790454998",
-      "viewers": 12,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "découverte",
-        "PNGtuberFR",
-        "jeuoffert",
-        "aweandwonderinteractive",
-        "minimonuments"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hagosan-640x360.jpg",
-      "startedAt": "2026-12-15T08:35:27Z"
-    },
-    {
-      "id": "318665977827",
-      "login": "kara_lenvy",
-      "name": "kara_lenvy",
-      "title": "[FR] Petit planet, on se pose avec son petit café, thé ou chocolat ♥",
-      "category": "Petit Planet",
-      "categoryId": "2110853464",
-      "viewers": 12,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "sociable",
-        "PNGtuberFR",
-        "pngtuber",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kara_lenvy-640x360.jpg",
-      "startedAt": "2026-12-15T08:13:48Z"
-    },
-    {
-      "id": "318666131555",
-      "login": "serah_akashi",
-      "name": "Serah_Akashi",
-      "title": "monster hunter Wild en fin de compte...",
-      "category": "Monster Hunter Wilds",
-      "categoryId": "1286077738",
-      "viewers": 11,
-      "language": "fr",
-      "tags": [
         "anglais",
-        "pngtuber",
         "Français",
-        "detente",
-        "Vtuber",
-        "chill",
-        "safeplace",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_serah_akashi-640x360.jpg",
-      "startedAt": "2026-12-15T09:01:29Z"
-    },
-    {
-      "id": "318665484900",
-      "login": "aleknms",
-      "name": "aleknms",
-      "title": "Crimson Desert - 26ème épisode -La flèche des étoiles",
-      "category": "Crimson Desert",
-      "categoryId": "515186",
-      "viewers": 11,
-      "language": "fr",
-      "tags": [
-        "Vtuber",
-        "Gaming",
-        "Goodvibes",
-        "Bienveillance",
-        "Chill",
-        "Fun",
-        "Divertissement",
-        "Aventure",
-        "RPG",
-        "JRPG"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aleknms-640x360.jpg",
-      "startedAt": "2026-12-15T08:50:11Z"
-    },
-    {
-      "id": "318609736290",
-      "login": "siirho",
-      "name": "Siirho",
-      "title": "[VTUBERFR] ⌘ Drunken Goddess Reflux ⌘ On continue ce jeu du démon !! ⌘ !clip !discord !don !SmolVTA",
-      "category": "Drunken Goddess Reflux",
-      "categoryId": "456056841",
-      "viewers": 10,
-      "language": "fr",
-      "tags": [
-        "français",
-        "chill",
-        "vtuber",
-        "FRVTubers",
-        "pngtuber",
-        "vtuberfr",
-        "Furry",
-        "Français",
-        "drunkengoddessreflux",
-        "PUKEYGODDESSSHOTTRICK"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_siirho-640x360.jpg",
-      "startedAt": "2026-12-15T08:13:59Z"
-    },
-    {
-      "id": "319754400229",
-      "login": "tsutsunart",
-      "name": "TsuTsunArt",
-      "title": "[Vtuber FR] Stream Art PWYW *open*(!prices !vgen !throne !tips)",
-      "category": "Art",
-      "categoryId": "509660",
-      "viewers": 10,
-      "language": "fr",
-      "tags": [
-        "vtuber",
-        "tsutsunart",
-        "chill",
-        "furry",
-        "Français",
-        "CuteStreamer",
-        "CommissionOPEN",
-        "Rediffusion",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tsutsunart-640x360.jpg",
-      "startedAt": "2026-12-15T09:27:44Z"
-    },
-    {
-      "id": "318610122338",
-      "login": "chipstem",
-      "name": "Chipstem",
-      "title": "[ISLA SONORA] Je cours VITE",
-      "category": "The Isle",
-      "categoryId": "490948",
-      "viewers": 9,
-      "language": "fr",
-      "tags": [
-        "safeplace",
-        "Vtuber",
-        "MaladieChronique",
-        "CrierFort",
-        "TDAH",
-        "Français",
-        "vtuberfr"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chipstem-640x360.jpg",
-      "startedAt": "2026-12-15T10:07:46Z"
-    },
-    {
-      "id": "318666132323",
-      "login": "ninsufr",
-      "name": "NinsuFR",
-      "title": "La roue des malus en lobby ouvert c'est trop fun ! (non) | !discord !link !lurk",
-      "category": "Monster Hunter Wilds",
-      "categoryId": "1286077738",
-      "viewers": 9,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "fr",
-        "vtuber",
-        "vtuberfr",
-        "gaming",
-        "vtubing",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ninsufr-640x360.jpg",
-      "startedAt": "2026-12-15T09:01:34Z"
-    },
-    {
-      "id": "318610196962",
-      "login": "rumikari",
-      "name": "Rumikari",
-      "title": "C'est bon j'ai le studio aujourd'hui ?? (Avec le Barbu)",
-      "category": "Petit Planet",
-      "categoryId": "2110853464",
-      "viewers": 8,
-      "language": "fr",
-      "tags": [
-        "VtuberFR",
-        "Pegi16",
-        "Français",
-        "SousTitres",
-        "Dessin",
-        "jeuxvidéo",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rumikari-640x360.jpg",
-      "startedAt": "2026-12-15T10:28:27Z"
-    },
-    {
-      "id": "318665265892",
-      "login": "raptaryia",
-      "name": "raptaryia",
-      "title": "[VTUBER]  Study puis vroid !!",
-      "category": "Art",
-      "categoryId": "509660",
-      "viewers": 8,
-      "language": "fr",
-      "tags": [
-        "art",
-        "lgbt",
-        "LGBTQIAPlus",
-        "vtuber",
-        "vtuberfr",
-        "safeplace",
-        "Français",
-        "CoworkingVibes",
-        "FFXIV",
-        "residentevil"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raptaryia-640x360.jpg",
-      "startedAt": "2026-12-15T07:34:55Z"
-    },
-    {
-      "id": "319623448295",
-      "login": "seigneur_exzor",
-      "name": "seigneur_exzor",
-      "title": "[VtuberFR/Eng] - La survie matinal =^w^=",
-      "category": "Minecraft",
-      "categoryId": "27471",
-      "viewers": 6,
-      "language": "fr",
-      "tags": [
-        "Vtuber",
-        "gaming",
-        "geometrydash",
-        "Furry",
-        "ASMRvisual",
-        "art",
-        "chill",
-        "Retro",
-        "Anime",
-        "Français"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_seigneur_exzor-640x360.jpg",
-      "startedAt": "2026-12-15T08:56:54Z"
-    },
-    {
-      "id": "318609933026",
-      "login": "kellynavt",
-      "name": "KellynaVT",
-      "title": "💜 💛[Mic Off +18  VtuberFR] Session toute Cosy sur plusieurs jeux pour se détendre 💜 💛 | !lurk !réseaux !discord 💜 💛",
-      "category": "Call of Duty: Modern Warfare 4",
-      "categoryId": "1478650472",
-      "viewers": 5,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "Transgenre",
-        "Femme",
-        "ASMR",
-        "chill",
-        "Vtuber",
-        "vtuberfr",
-        "LGBT",
-        "LGBTQFriendly",
-        "Lesbienne"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kellynavt-640x360.jpg",
-      "startedAt": "2026-12-15T09:15:43Z"
-    },
-    {
-      "id": "318665749476",
-      "login": "chiyomii_",
-      "name": "chiyomii_",
-      "title": "Gaming et chill",
-      "category": "Just Chatting",
-      "categoryId": "509658",
-      "viewers": 5,
-      "language": "fr",
-      "tags": [
-        "Vtuber",
-        "Vtubing",
-        "VtuberFR",
-        "Gaming",
-        "Chill",
-        "Français"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chiyomii_-640x360.jpg",
-      "startedAt": "2026-12-15T10:02:29Z"
-    },
-    {
-      "id": "318666718947",
-      "login": "kazmaal_",
-      "name": "KazMaal_",
-      "title": "⚔️ -Farm, succès et panthéon ! | | Live #71 | 15/12/2026",
-      "category": "Guild Wars 2",
-      "categoryId": "19357",
-      "viewers": 5,
-      "language": "fr",
-      "tags": [
-        "vtuberfr",
-        "Discussions",
-        "Détente",
-        "Français",
-        "MMORPG",
-        "conseils",
-        "AideAuxNouveaux"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kazmaal_-640x360.jpg",
-      "startedAt": "2026-12-15T11:20:21Z"
-    },
-    {
-      "id": "318666012004",
-      "login": "chinyu_ff",
-      "name": "chinyu_ff",
-      "title": "phasmooo on teste la maj noel  @akayastream",
-      "category": "Phasmophobia",
-      "categoryId": "518184",
-      "viewers": 4,
-      "language": "fr",
-      "tags": [
-        "vtuber",
-        "Français",
-        "chiil",
-        "multigaming",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chinyu_ff-640x360.jpg",
-      "startedAt": "2026-12-15T11:04:45Z"
-    },
-    {
-      "id": "318609919202",
-      "login": "yamikovt",
-      "name": "YamikoVT",
-      "title": "🖤 SILVER PALACE | On poursuit les mystères et l’aventure ! 🌙🦇 !discord !lurk",
-      "category": "Silver Palace",
-      "categoryId": "1673502163",
-      "viewers": 4,
-      "language": "fr",
-      "tags": [
-        "vtuberfr",
-        "Français",
-        "Vtuber",
-        "cozygaming",
-        "chill",
-        "gamingfr",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yamikovt-640x360.jpg",
-      "startedAt": "2026-12-15T09:12:30Z"
-    },
-    {
-      "id": "318666532963",
-      "login": "meizy_jb",
-      "name": "Meizy_jb",
-      "title": "🌺[FR] Un petit stream impro🌺 // ✨ !insta !site ✨",
-      "category": "Just Chatting",
-      "categoryId": "509658",
-      "viewers": 4,
-      "language": "fr",
-      "tags": [
-        "safeplace",
-        "artist",
-        "Meizy",
-        "Français",
-        "gaming",
-        "pngtuber",
-        "Rediffusion",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_meizy_jb-640x360.jpg",
-      "startedAt": "2026-12-15T10:43:03Z"
-    },
-    {
-      "id": "318665711715",
-      "login": "kamicie",
-      "name": "KamiCie",
-      "title": "[𝗩𝘁𝘂𝗯𝗲𝗿 𝗙𝗿/𝗘𝗻] 𝐎𝐧 𝐬𝐮𝐢𝐬 𝐥𝐞 𝐜𝐡𝐞𝐦𝐢𝐧 𝐝𝐞𝐬 𝐄𝐱𝐢𝐥𝐞𝐫 !",
-      "category": "Path of Exile 2",
-      "categoryId": "1702520304",
-      "viewers": 4,
-      "language": "fr",
-      "tags": [
-        "vtuberfr",
-        "safeplace",
-        "vtuber",
-        "Français",
-        "LGBTQFriendly",
-        "EnglishFriendly",
-        "Gacha",
-        "humours",
-        "fantasy",
-        "MMO"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kamicie-640x360.jpg",
-      "startedAt": "2026-12-15T06:25:18Z"
-    },
-    {
-      "id": "318665869668",
-      "login": "alamareth_",
-      "name": "alamareth_",
-      "title": "✏️ Montage zine avant distribution - !discord !lurk !youtube",
-      "category": "Art",
-      "categoryId": "509660",
-      "viewers": 4,
-      "language": "fr",
-      "tags": [
-        "Search",
-        "Dessin",
-        "bandedessinée",
-        "zine",
-        "fanzine",
-        "BD",
-        "Queer",
-        "fr",
-        "Vtuber",
-        "vtfr"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alamareth_-640x360.jpg",
-      "startedAt": "2026-12-15T10:31:27Z"
-    },
-    {
-      "id": "319809668454",
-      "login": "beecelt",
-      "name": "BeeCELT",
-      "title": "🎮 Je débute sur Palword MAJ 👋",
-      "category": "Palworld",
-      "categoryId": "1036710512",
-      "viewers": 4,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "PvPvE",
-        "PS5",
-        "ActionAdventure",
-        "Vtuber",
-        "fr"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_beecelt-640x360.jpg",
-      "startedAt": "2026-12-15T10:22:58Z"
-    },
-    {
-      "id": "319754658533",
-      "login": "pokiipitch",
-      "name": "PokiiPitch",
-      "title": "Dev & Play... Piu piu kaboom! MTX Perso, me voila entrain de développer des trucs pour POE2? :O",
-      "category": "The Bazaar",
-      "categoryId": "494436328",
-      "viewers": 3,
-      "language": "fr",
-      "tags": [
-        "Vtuber",
-        "Furry",
-        "robot",
-        "DigitalArt",
-        "Français",
-        "Tutorial",
-        "aide",
-        "English",
-        "AI",
-        "OpenAI"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pokiipitch-640x360.jpg",
-      "startedAt": "2026-12-15T10:09:52Z"
-    },
-    {
-      "id": "318610116578",
-      "login": "lucydrackieneko",
-      "name": "LucyDrackieNeko",
-      "title": "「FR/en」On continue de taper sur Karstaag !! !avatar !vod !lurk",
-      "category": "The Elder Scrolls V: Skyrim - Special Edition",
-      "categoryId": "1050003477",
-      "viewers": 3,
-      "language": "fr",
-      "tags": [
-        "chill",
-        "fr",
-        "eng",
-        "Pngtuber",
-        "Vtuber",
-        "Furry",
-        "Français"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lucydrackieneko-640x360.jpg",
-      "startedAt": "2026-12-15T10:05:38Z"
-    },
-    {
-      "id": "318610189922",
-      "login": "muujinki",
-      "name": "Muujinki",
-      "title": "Petit Planet | Une planète, zéro organisation et beaucoup de chill 🌱",
-      "category": "Petit Planet",
-      "categoryId": "2110853464",
-      "viewers": 2,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "cozygaming",
-        "Vtuber",
-        "humour",
-        "chill",
-        "LGBTQIAPIus",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_muujinki-640x360.jpg",
-      "startedAt": "2026-12-15T10:26:07Z"
-    },
-    {
-      "id": "318610084450",
-      "login": "nikow95",
-      "name": "Nikow95",
-      "title": "Découverte Spyro !Discord !lurk",
-      "category": "Spyro the Dragon",
-      "categoryId": "1608308954",
-      "viewers": 2,
-      "language": "fr",
-      "tags": [
-        "chill",
-        "safeplace",
-        "Vtuber",
-        "vtuberfr",
-        "Français"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nikow95-640x360.jpg",
-      "startedAt": "2026-12-15T09:57:38Z"
-    },
-    {
-      "id": "318666431971",
-      "login": "kaelerion",
-      "name": "Kaelerion",
-      "title": "[Lol] Une lueur dans les Ombres !Rank!",
-      "category": "League of Legends",
-      "categoryId": "21779",
-      "viewers": 2,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "chill",
-        "vtuberfr",
-        "Vtuber",
-        "dropactif",
-        "Rediffusion",
-        "switch2",
-        "Peinturesurfigurine",
-        "peinturefigurines",
-        "Peinture"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaelerion-640x360.jpg",
-      "startedAt": "2026-12-15T10:20:06Z"
-    },
-    {
-      "id": "319623535463",
-      "login": "peppercaat",
-      "name": "Peppercaat",
-      "title": "LE GRAND RETOUR !!!!!",
-      "category": "NARAKA: BLADEPOINT",
-      "categoryId": "515474",
-      "viewers": 2,
-      "language": "fr",
-      "tags": [
-        "vtuber",
-        "safeplace",
-        "drole",
-        "vf",
-        "suisse",
-        "funny",
-        "pourtoi",
-        "Français",
-        "NarakaBladePoint"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_peppercaat-640x360.jpg",
-      "startedAt": "2026-12-15T09:12:00Z"
-    },
-    {
-      "id": "318609868514",
-      "login": "yumi64_",
-      "name": "yumi64_",
-      "title": "On teste enfin le DLC [Silksong] [VTUBERFR]",
-      "category": "Hollow Knight: Silksong",
-      "categoryId": "511391",
-      "viewers": 2,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "FriendlyPlace",
-        "TransFriendly",
-        "TransRights",
-        "withfriends",
-        "Anime",
-        "Vtuber",
-        "vtuberfr",
-        "VTuberFrance",
-        "girlfailure"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yumi64_-640x360.jpg",
-      "startedAt": "2026-12-15T08:57:43Z"
-    },
-    {
-      "id": "318666028260",
-      "login": "nayulina",
-      "name": "Nayulina",
-      "title": "🐲Continuons notre avancé sur Awakening🐲",
-      "category": "Dragon Age™: Origins",
-      "categoryId": "18958",
-      "viewers": 2,
-      "language": "fr",
-      "tags": [
-        "Détente",
-        "Vtuber",
-        "PartieTranquille",
-        "vtuberfr",
-        "Français",
-        "streameuse",
         "Découverte",
-        "PremièrePartie"
+        "Horror",
+        "PurtZu",
+        "GTA6"
       ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nayulina-640x360.jpg",
-      "startedAt": "2026-12-15T11:07:37Z"
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puru_kirby-640x360.jpg",
+      "startedAt": "2026-12-15T23:11:35Z"
     },
     {
-      "id": "318609865058",
-      "login": "gartouff",
-      "name": "Gartouff",
-      "title": "Elden Ring TIME / Darktide vers 13h   !lurk !links",
-      "category": "ELDEN RING",
-      "categoryId": "512953",
-      "viewers": 2,
-      "language": "fr",
-      "tags": [
-        "chaos",
-        "Français",
-        "40k",
-        "NoBackseating",
-        "vtuberfr",
-        "vtuber",
-        "gaming",
-        "DropsActivés",
-        "fr"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gartouff-640x360.jpg",
-      "startedAt": "2026-12-15T08:56:41Z"
-    },
-    {
-      "id": "318665468900",
-      "login": "queenyamika",
-      "name": "QueenYamika",
-      "title": "Je déteste les impériaux c'est décidé !| Furry Trans Girl FR | !don !tiktok !youtube !lurk !discord !twitter",
-      "category": "Fire Emblem: Three Houses",
-      "categoryId": "495202",
-      "viewers": 1,
-      "language": "fr",
-      "tags": [
-        "Furry",
-        "Transgender",
-        "Français",
-        "Wolf",
-        "Wolfgirl",
-        "Rediffusion",
-        "Vtuber",
-        "wolfpngtuber",
-        "PNGTtuber",
-        "LGBTQIA"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_queenyamika-640x360.jpg",
-      "startedAt": "2026-12-15T08:45:11Z"
-    },
-    {
-      "id": "318665938659",
-      "login": "pnidare",
-      "name": "pnidare",
-      "title": "[ Matinale ] minecraft pour se detendre [fr]",
-      "category": "Minecraft",
-      "categoryId": "27471",
-      "viewers": 1,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "jeuxvideo",
-        "Homme",
-        "Vtuber",
-        "valorant"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pnidare-640x360.jpg",
-      "startedAt": "2026-12-15T08:00:42Z"
-    },
-    {
-      "id": "318666046308",
-      "login": "sensei_shaihu",
-      "name": "sensei_shaihu",
-      "title": "🐉 WoW Forever FR | De zéro à héros | Bienvenue au dojo !",
-      "category": "World of Warcraft",
-      "categoryId": "18122",
-      "viewers": 1,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "wowforever",
-        "MMORPG",
-        "PvEPvP",
-        "Quêtes",
-        "Exploration",
-        "chill",
-        "gamingfr",
-        "pngtuber",
-        "farm"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sensei_shaihu-640x360.jpg",
-      "startedAt": "2026-12-15T11:12:32Z"
-    },
-    {
-      "id": "318665180259",
-      "login": "frenchthetoasttlive",
-      "name": "frenchthetoasttlive",
-      "title": "🍞|Drops + Sub Gift | Subathon de la DEPRESSION => 1 sub = 15 min",
-      "category": "Path of Exile 2",
-      "categoryId": "1702520304",
-      "viewers": 1,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "English",
-        "Toast",
-        "toaster",
-        "Vtuber",
-        "Speedrun",
-        "PoE",
-        "pathofexile2",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frenchthetoasttlive-640x360.jpg",
-      "startedAt": "2026-12-15T02:05:12Z"
-    },
-    {
-      "id": "318665548772",
-      "login": "eponachan",
-      "name": "EponaChan",
-      "title": "la matinée sur le BATO ⛵",
-      "category": "Flux Empyrean",
-      "categoryId": "2025510239",
-      "viewers": 1,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "Vtuber",
-        "chill",
-        "gaming",
-        "vtuberfr",
-        "Dessin"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_eponachan-640x360.jpg",
-      "startedAt": "2026-12-15T09:08:27Z"
-    },
-    {
-      "id": "318665800164",
-      "login": "goodzoupe",
-      "name": "goodzoupe",
-      "title": "[FR] DES PRIMOS DES PRIMOS DES PRIMOS",
-      "category": "Genshin Impact",
-      "categoryId": "513181",
-      "viewers": 1,
-      "language": "fr",
-      "tags": [
-        "français",
-        "jeu",
-        "pngtuber",
-        "gaming",
-        "Français"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_goodzoupe-640x360.jpg",
-      "startedAt": "2026-12-15T10:13:14Z"
-    },
-    {
-      "id": "319620089575",
-      "login": "yodhab",
-      "name": "YodHab",
-      "title": "Lightning Subathon Edition Fin D'Année 2026: J-27 Reprise de votre Programme à 18H | !don !patreon",
-      "category": "Special Events",
-      "categoryId": "509663",
-      "viewers": 1,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "vtuberfr",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yodhab-640x360.jpg",
-      "startedAt": "2026-12-14T22:12:35Z"
-    },
-    {
-      "id": "318666039907",
-      "login": "beanki_",
-      "name": "Beanki_",
-      "title": "on continue l'entrainement, ajd je prend ma revanche sur les pieds !!!",
-      "category": "Art",
-      "categoryId": "509660",
-      "viewers": 1,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "beanki",
-        "Dessin",
-        "draw",
-        "ART",
-        "CommissionOPEN",
-        "pngtuber",
-        "commissions",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_beanki_-640x360.jpg",
-      "startedAt": "2026-12-15T08:34:31Z"
-    },
-    {
-      "id": "318666289507",
-      "login": "tsubakiaishi",
-      "name": "tsubakiaishi",
-      "title": "MINECRAFT HARDCORE MODDÉ | Une seule vie, une grande aventure !",
-      "category": "Minecraft",
-      "categoryId": "27471",
-      "viewers": 1,
-      "language": "fr",
-      "tags": [
-        "fr",
-        "Français",
-        "Vtuber",
-        "Rediffusion"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tsubakiaishi-640x360.jpg",
-      "startedAt": "2026-12-15T09:43:58Z"
-    },
-    {
-      "id": "318666092516",
-      "login": "suikagobeline",
-      "name": "SuikaGobeline",
-      "title": "[FR | 18+] Gobeline LIVE | Petite session Raccoon avec Octolidia! |  !poisse !de !bonk !titre",
-      "category": "Dumpster Gang",
-      "categoryId": "426073307",
-      "viewers": 1,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "Chıll",
-        "safeplace",
-        "goblin",
-        "pngtuber",
-        "vtuberfr",
-        "GoblinGirl",
-        "pixelgame",
-        "pixelart",
-        "VTAFR"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_suikagobeline-640x360.jpg",
-      "startedAt": "2026-12-15T11:23:28Z"
-    },
-    {
-      "id": "318665510884",
-      "login": "donjonsetflacons",
-      "name": "DonjonsetFlacons",
-      "title": "TW (horreur/gore) Resident Runner",
-      "category": "SIGNALIS",
-      "categoryId": "508685",
-      "viewers": 1,
-      "language": "fr",
-      "tags": [
-        "PNGtuberFR",
-        "Contes",
-        "goblin",
-        "Français",
-        "matin",
-        "cuteandcuddly",
-        "ChaosGremlin",
-        "BAGARRRE"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_donjonsetflacons-640x360.jpg",
-      "startedAt": "2026-12-15T08:58:14Z"
-    },
-    {
-      "id": "318666357731",
-      "login": "sorenxas",
-      "name": "Sorenxas",
-      "title": "[FR/ENG] On continue Petit Planet puis Silver Palace fort fort",
-      "category": "Petit Planet",
-      "categoryId": "2110853464",
-      "viewers": 1,
-      "language": "fr",
-      "tags": [
-        "French",
-        "English",
-        "Français",
-        "Vtuber",
-        "multigaming",
-        "SafeSpace",
-        "LGBTQFriendly",
-        "DropsActivés"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sorenxas-640x360.jpg",
-      "startedAt": "2026-12-15T10:02:42Z"
-    },
-    {
-      "id": "318665920612",
-      "login": "lchiokamil",
-      "name": "lchiokamil",
-      "title": "Hunger! Progression des quêtes PNJ! (j'y comprend rien)",
-      "category": "",
-      "categoryId": "",
-      "viewers": 1,
-      "language": "fr",
-      "tags": [
-        "Français",
-        "FinalFantasy",
-        "Vtuber",
-        "gaming",
-        "samurai",
-        "VALORANＴ",
-        "HuntShowdown",
-        "monsterhunter",
-        "leagueoflegeneds",
-        "hunger"
-      ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lchiokamil-640x360.jpg",
-      "startedAt": "2026-12-15T10:43:34Z"
-    },
-    {
-      "id": "318666013796",
-      "login": "akayastream",
-      "name": "AkayaStream",
-      "title": "[FR-EN] Krampus ? avec @chinyu_ff",
-      "category": "Phasmophobia",
-      "categoryId": "518184",
-      "viewers": 0,
+      "id": "318671953379",
+      "login": "only_gumi",
+      "name": "Only_Gumi",
+      "title": "[EN/FR +18] || On decouvre le lore des VTUBER",
+      "category": "Honkai: Star Rail",
+      "categoryId": "213930085",
+      "viewers": 8,
       "language": "fr",
       "tags": [
         "Français",
         "VtuberEN",
         "vtuberfr",
+        "goodevibes",
+        "gaming",
+        "chill",
+        "Chaotic",
+        "viewergames",
+        "smallstreamer",
+        "DeadWeight"
+      ],
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_only_gumi-640x360.jpg",
+      "startedAt": "2026-12-15T20:25:47Z"
+    },
+    {
+      "id": "316722625900",
+      "login": "kaede_rig",
+      "name": "Kaede_Rig",
+      "title": "On fait un test de badges pour voir ce que ca donne et on prend une bonne dose de petit planet ? | !slots !niveau !sr",
+      "category": "Art",
+      "categoryId": "509660",
+      "viewers": 6,
+      "language": "fr",
+      "tags": [
+        "Vtuber",
+        "Vtuber3D",
+        "Madebymyself",
+        "NoIA",
+        "Française",
+        "Politessédemise",
+        "ChillVibes",
+        "Français",
+        "Rediffusion",
+        "ElfVTuber"
+      ],
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaede_rig-640x360.jpg",
+      "startedAt": "2026-12-16T04:56:49Z"
+    },
+    {
+      "id": "318614784994",
+      "login": "negius_oniyama",
+      "name": "Negius_Oniyama",
+      "title": "L'enquête continue",
+      "category": "Silver Palace",
+      "categoryId": "1673502163",
+      "viewers": 5,
+      "language": "fr",
+      "tags": [
+        "vtuber",
+        "Oni",
+        "vtuberFR",
+        "Français",
+        "English",
         "DropsActivés"
       ],
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_akayastream-640x360.jpg",
-      "startedAt": "2026-12-15T11:05:04Z"
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_negius_oniyama-640x360.jpg",
+      "startedAt": "2026-12-15T19:22:04Z"
+    },
+    {
+      "id": "318673354468",
+      "login": "omelyth",
+      "name": "Omelyth",
+      "title": "Let's go, 18h de quêtes nous attendent ! 🗺️🎮 | Genshin Impact",
+      "category": "Genshin Impact",
+      "categoryId": "513181",
+      "viewers": 3,
+      "language": "fr",
+      "tags": [
+        "Vtuber",
+        "VtuberFR",
+        "France",
+        "Français",
+        "DropsActivés"
+      ],
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_omelyth-640x360.jpg",
+      "startedAt": "2026-12-16T04:47:45Z"
+    },
+    {
+      "id": "321691484252",
+      "login": "hakuoroshin",
+      "name": "Hakuoroshin",
+      "title": "FR/QC Nouvelle aventure car pourquoi pas (retour au tactical)",
+      "category": "Disgaea 5 Complete",
+      "categoryId": "672270476",
+      "viewers": 3,
+      "language": "fr",
+      "tags": [
+        "cozy",
+        "Pngtuber",
+        "Français"
+      ],
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hakuoroshin-640x360.jpg",
+      "startedAt": "2026-12-16T02:22:28Z"
+    },
+    {
+      "id": "321921336800",
+      "login": "eryeo",
+      "name": "Eryeo",
+      "title": "🎣 Deux neurones, une canne à pêche et aucun talent !",
+      "category": "How to Fish",
+      "categoryId": "1898040946",
+      "viewers": 2,
+      "language": "fr",
+      "tags": [
+        "Québec",
+        "Détente",
+        "vtubegaming",
+        "jeuxvidéo",
+        "NouveausurTwitch",
+        "débutant",
+        "NouveauxStreameur",
+        "Français",
+        "Vtuber",
+        "Rediffusion"
+      ],
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_eryeo-640x360.jpg",
+      "startedAt": "2026-12-15T23:41:45Z"
+    },
+    {
+      "id": "321620748382",
+      "login": "tylou_officiel",
+      "name": "tylou_officiel",
+      "title": "[QC/FR/ENG] La pêche version gros calibre | !discord !youtube !Don",
+      "category": "How to Fish",
+      "categoryId": "1898040946",
+      "viewers": 1,
+      "language": "fr",
+      "tags": [
+        "QC",
+        "VTuber",
+        "VTubing",
+        "FR",
+        "Gaming",
+        "Chill",
+        "Interactive",
+        "tech",
+        "AI",
+        "EN"
+      ],
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tylou_officiel-640x360.jpg",
+      "startedAt": "2026-12-16T00:03:34Z"
+    },
+    {
+      "id": "319620089575",
+      "login": "yodhab",
+      "name": "YodHab",
+      "title": "Lightning Subathon Edition Fin D'Année 2026: J-28  Reprise de votre Programme Jeudi à 18H | !don !patreon",
+      "category": "Watch Your Plastic Duck",
+      "categoryId": "539102438",
+      "viewers": 1,
+      "language": "fr",
+      "tags": [
+        "Français",
+        "vtuberfr"
+      ],
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yodhab-640x360.jpg",
+      "startedAt": "2026-12-14T22:12:35Z"
     }
   ],
   "spotlightStreams": [],
   "users": {
-    "lechatencostume": {
-      "id": "816013342",
-      "login": "lechatencostume",
-      "displayName": "LeChatEnCostume",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f23bd9a8-96d3-4476-b221-31ad82599f60-profile_image-300x300.png",
-      "description": "Expert en analyse de build PoE, et en theorycraft ! Quand on est sur du PoE, vous pouvez cliquer sur un petit onglet tout à gauche du lecteur du stream pour voir mon stuff !",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/93ae4fcb-6ca1-46ee-bf72-9666b4e84de6-channel_offline_image-1920x1080.png"
+    "negius_oniyama": {
+      "id": "57851663",
+      "login": "negius_oniyama",
+      "displayName": "Negius_Oniyama",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/664e4bcb-97aa-47a3-ac30-2be73ab41e1d-profile_image-300x300.png",
+      "description": "Salut, Je suis un Oni barman Vstreamer/Vtuber FR/EN & Digital ArtistJe stream essentiellement des jeux vidéo et du dessinN'hésitez pas a venir boire un verre dans mon bar Yama",
+      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/81f5ab1c-6440-4cf2-b06c-5b0c097b4f5d-channel_offline_image-1920x1080.png"
     },
-    "kazmaal_": {
-      "id": "1436874378",
-      "login": "kazmaal_",
-      "displayName": "KazMaal_",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/62a156d2-c596-4844-a416-81ecc2c4c6da-profile_image-300x300.png",
-      "description": "♦️ - Kazmaal_ : Individu au comportement variant entre malchance, mauvaise foi et blagues douteuses. Joueur principalement axés sur les MMORPG, MOBA et jeux d'horreur. Si ça te tente, alors va chercher des snacks, une boisson et pose toi devant ce live ! Contact : kazmaal.contact@gmail.com",
+    "kaede_rig": {
+      "id": "929112899",
+      "login": "kaede_rig",
+      "displayName": "Kaede_Rig",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/4e28af3d-b7a0-407c-8cf7-1e611c55f53f-profile_image-300x300.png",
+      "description": "Kaede | VTubeuse FR | Art & Gaming ✨ Apprentie sur Blender depuis août 2026, avec l'ambition de devenir généraliste 3D… Le chemin s'annonce long ! 😅Côté gaming, je joue à ce qui me fait envie, sans prétendre être une pro ! Souvent dans la lune, mes bêtises nous offrent de bons fous rires.",
       "offlineImage": ""
+    },
+    "omelyth": {
+      "id": "1237977205",
+      "login": "omelyth",
+      "displayName": "Omelyth",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/6bda4768-8b64-4f04-bb67-88b7e338e234-profile_image-300x300.png",
+      "description": "Granny Lyth 🛼🛹Du Lundi au Samedi à partir de 6h15/6h30",
+      "offlineImage": ""
+    },
+    "nixy_vt": {
+      "id": "1244689869",
+      "login": "nixy_vt",
+      "displayName": "nixy_vt",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/ca1d005f-eec6-4d31-9122-dea6459de1a9-profile_image-300x300.png",
+      "description": "Je fais un peu n'importe quoi, mais c'est chill ici | @Nixy.vt@gmail.com",
+      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/0e61b953-ccda-4211-afb4-5a41bbc2436c-channel_offline_image-1920x1080.jpeg"
+    },
+    "greedygabe": {
+      "id": "151679550",
+      "login": "greedygabe",
+      "displayName": "GreedyGabe",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f61e6d36-72f2-4af4-9310-f255e861b077-profile_image-300x300.png",
+      "description": "Le seul et l'unique Roi des Enfers! Entre jeux d'horreur et chaos, le fun est au rendez-vous 😈 Virtual streamer 🕹️Fr/Qc/en",
+      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/d4a3f7d4-b88e-43e5-b6dd-122d3ff9b544-channel_offline_image-1920x1080.png"
+    },
+    "star_phoenix__": {
+      "id": "446798131",
+      "login": "star_phoenix__",
+      "displayName": "star_phoenix__",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e987a032-46f3-47a2-acb7-6f0a42736540-profile_image-300x300.png",
+      "description": "Soir soir ! Je suis Star Phoenix, petit streameur vtuber, piéger dans un cercle magique spatio-temporel d’où je vois votre monde a travers les livre d’aventures de ma bibliothèque ! Alors venez je vous fais sortir de se monde ennuyeux et catastrophiques pour qu’on vive de folles aventures ensemble",
+      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/210fa63c-93c6-4687-9886-6dc738fb0796-channel_offline_image-1920x1080.png"
+    },
+    "aikamorii": {
+      "id": "45961015",
+      "login": "aikamorii",
+      "displayName": "AikaMorii",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3e4f2914-a080-4e0d-9803-72048540dabe-profile_image-300x300.png",
+      "description": "ღ Une tanuki, Passionnée des idoles, Venez pour de la joie et de la bonne humeur ( et un peu de rage ) ♥ Multigaming et Gambling Addict ( Gasha et + )",
+      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/432bc8b0-c135-49e5-bcad-70453fc4ab06-channel_offline_image-1920x1080.png"
+    },
+    "eryeo": {
+      "id": "556202622",
+      "login": "eryeo",
+      "displayName": "Eryeo",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/5a654606-ba8e-43fb-8910-ed504feea5e4-profile_image-300x300.png",
+      "description": "🎮 Nouveau VTuber en quête de fun et de défis !🎤 Streaming de jeux vidéo, rires et aventures épiques.📅 rejoins la communauté !🌟 Let's play, let's grow, et surtout, viens discuter dans le chat ! 🚀",
+      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/1e1022ee-dd92-4d26-a0af-282cae34b114-channel_offline_image-1920x1080.png"
     },
     "ryllaka": {
       "id": "1318737161",
@@ -1381,124 +400,44 @@
       "description": "Hellow~ C'est Ryllaka, votre mi-louve au QI négatif! Ici on discute, je découvre de nouveaux jeux, je fais du multiplayer avec le tchat et du réact' à des films et séries !  ",
       "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/e2fb87b8-d1d7-4eda-80d9-6f35258513b9-channel_offline_image-1920x1080.png"
     },
-    "kara_lenvy": {
-      "id": "38998263",
-      "login": "kara_lenvy",
-      "displayName": "kara_lenvy",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/777fa600-61b7-4324-bd65-6668701eee8d-profile_image-300x300.png",
-      "description": "Bonjour ! Moi c'est Lenvy, mais on me retrouve aussi sur divers jeux sous le nom de Kara !Fan de jeu vidéo depuis ma plus tendre enfance, je viens stream parfois sur Twitch juste pour le plaisir ! N'hésitez pas à passer faire coucou ♥",
+    "yuann_art": {
+      "id": "411014391",
+      "login": "yuann_art",
+      "displayName": "Yuann_art",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/eaf04d80-56fe-4d5a-9a33-dd04e440f814-profile_image-300x300.png",
+      "description": "🎨 VTuber & artiste ! Je stream des dessins et des illustrations de temps en temps. Rejoins-moi pour discuter et créer ensemble ! ✨🖌️",
       "offlineImage": ""
     },
-    "alamareth_": {
-      "id": "105249172",
-      "login": "alamareth_",
-      "displayName": "alamareth_",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/826d5e29-80d9-4244-8f8e-e39ae2f82387-profile_image-300x300.png",
-      "description": "Là pour l'ego-trip et le divertissement. Vtube car je suis sensée être au taff :)",
-      "offlineImage": ""
+    "oujifarg": {
+      "id": "88410355",
+      "login": "oujifarg",
+      "displayName": "Oujifarg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/0fe460e8-6b0d-41f4-b548-2069abdceaff-profile_image-300x300.png",
+      "description": "Je stream sans doute à partir de 19h Prankex🐒Ici par manque d'attention😔Un jour je gribouillerais comme jamais 🖌️",
+      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/0adc0d15-eb68-42d8-b019-159d47165c70-channel_offline_image-1920x1080.png"
     },
-    "eponachan": {
-      "id": "185582834",
-      "login": "eponachan",
-      "displayName": "EponaChan",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/56475ba5-5dc0-4d9f-9e01-872215c2bafb-profile_image-300x300.png",
-      "description": "Hello, je suis Epona ! ✨ Ici tu trouveras principalement du gaming seule ou entre amis et du dessin. Pose toi un moment 🍵 et n'hésite pas à tchatcher ✨⚠️ Soyez à l'aise avec les jurons, j'en dis parfois ⚠️",
-      "offlineImage": ""
+    "puru_kirby": {
+      "id": "58313007",
+      "login": "puru_kirby",
+      "displayName": "puru_kirby",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/b603f48b-04bf-4afb-881c-6227b197d55f-profile_image-300x300.png",
+      "description": "Streamer depuis mai 2022, j'explore sans limite : du RPG au survival-horreur, chaque univers a sa place. Mais mon cœur appartient à Resident Evil, là où l’horreur et l’adrénaline se rencontrent ✨ 🐰 Actuellement : 𝔾𝕋𝔸 𝕍𝕀 💜",
+      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/62e9809f-ce03-46af-b23f-cad3c7f48521-channel_offline_image-1920x1080.png"
     },
-    "yodhab": {
-      "id": "464143806",
-      "login": "yodhab",
-      "displayName": "YodHab",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3d3a7d2e-2a32-4efc-969e-e87647287e09-profile_image-300x300.png",
-      "description": "Votre Streamer Vtubeur du tonnerre !!! On vise encore plus loin, toujours plus haut, toujours plus fort !!! Rejoins la communauté Lightning !!!",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/75382b63-55ec-4561-bc90-c1c4ad4e9590-channel_offline_image-1920x1080.png"
+    "only_gumi": {
+      "id": "1064793527",
+      "login": "only_gumi",
+      "displayName": "Only_Gumi",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/7f439693-d4d3-49f5-98e8-e59605dd9d8f-profile_image-300x300.png",
+      "description": "🦊 Gumi • Kitsune Divin de la Mort. Ancien humain dont le destin fut réécrit après un sacrifice. Gardien des âmes, maître du destin. 🎮 Multi-gaming • 🎤 Concerts live • 💜 Une communauté où chaque âme est la bienvenue.",
+      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/86403026-7c64-497e-b5d7-df1ec0b1a33a-channel_offline_image-1920x1080.jpeg"
     },
-    "askemys": {
-      "id": "94644181",
-      "login": "askemys",
-      "displayName": "Askemys",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/673fe4f8-751e-4cc0-8e80-46d3990b72c3-profile_image-300x300.png",
-      "description": "oui - Bélier très curieuse et passionnée par tout ! Du multi-gaming passant par de l'art, installez vous confortablement ♥ - Email pro : ttv.askemys@gmail.com | LG6 simeksa (WF)",
-      "offlineImage": ""
-    },
-    "layunara": {
-      "id": "421432806",
-      "login": "layunara",
-      "displayName": "Layunara",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1430b4a9-d542-4ff1-929c-5ce0e329963e-profile_image-300x300.png",
-      "description": "Une VTubeuse lapine, un plateau TV, des jeux, du dessin et surtout… vous !✨",
-      "offlineImage": ""
-    },
-    "seigneur_exzor": {
-      "id": "193376070",
-      "login": "seigneur_exzor",
-      "displayName": "seigneur_exzor",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/12b18e3c-908a-440f-9c5f-d99fad11ba20-profile_image-300x300.png",
-      "description": "Salutation, Moi c'est EXZOR ! Je voyage de monde en monde, et cherche à découvrire de nouveau horizon. Venez avec moi dans mon épopé pour ne pas rater nos aventures palpitentes. ",
-      "offlineImage": ""
-    },
-    "pokiipitch": {
-      "id": "41606625",
-      "login": "pokiipitch",
-      "displayName": "PokiiPitch",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/2a7474c6-2f45-4248-8f09-204f54880e90-profile_image-300x300.png",
-      "description": "Bio genre biologique à la puissance alchimique!",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/95055c6e-d7d2-4878-95ee-e8b934e0db35-channel_offline_image-1920x1080.jpeg"
-    },
-    "queenyamika": {
-      "id": "266495275",
-      "login": "queenyamika",
-      "displayName": "QueenYamika",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1eed1c54-e0d5-4899-a4a4-48445e129672-profile_image-300x300.png",
-      "description": "Youtubeuse et Streameuse,  je fais des lives sur tout les jeux qui m'intéresse, et sur tout type de plate-formes. Mon but est de vous faire passer un bon moment et d'échanger avec vous en parlant de tout et de rien.",
-      "offlineImage": ""
-    },
-    "sorenxas": {
-      "id": "90547587",
-      "login": "sorenxas",
-      "displayName": "Sorenxas",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/223a2e96-5844-4d1f-aa1d-68856aa100b3-profile_image-300x300.png",
-      "description": "VTUBER agenrée venant d'un monde virtuelle où la nature n'existe presque plus et qui vient diffuser ses muses sur Twitch afin de propager joie et bonne humeur",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/a7997035-848d-4e6c-96f1-d32388d818c8-channel_offline_image-1920x1080.png"
-    },
-    "chinyu_ff": {
-      "id": "809803356",
-      "login": "chinyu_ff",
-      "displayName": "chinyu_ff",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8729c281-63db-4e0d-a56a-e533bf1ed722-profile_image-300x300.png",
-      "description": "Chinyu mère de deux renards bien rusé.J'aime tous sorte de jeux et embêter mes renards est ma passions ! :DJe suis un mystère pour moi même :3",
-      "offlineImage": ""
-    },
-    "yamikovt": {
-      "id": "1354012152",
-      "login": "yamikovt",
-      "displayName": "YamikoVT",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/7972e01a-f7a6-403b-96b3-3603a3a5e32b-profile_image-300x300.png",
-      "description": "Je suis Yamiko, vampire kitsune née sous la lumière de la lune. 🩸🦊 Bienvenue dans mon Antre, un refuge entre ombre, mystère et douceur nocturne. Entre, installe-toi… et découvre peu à peu les secrets que la nuit garde encore cachés. 🌙🦇",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6135777-be34-478e-a577-02bd751fe5d8-channel_offline_image-1920x1080.png"
-    },
-    "lchiokamil": {
-      "id": "478201640",
-      "login": "lchiokamil",
-      "displayName": "lchiokamil",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/42238859-6127-47dc-b08f-a2cda8a201e3-profile_image-300x300.png",
-      "description": "-Bonjour, je suis un Vtuber français. Je joue principalement à des jeux RPG MMO et FPS mais touche aussi un peu a tout!-J'aime beaucoup l'univers japonais et pratiquant l'iaido, mes jeux sont donc aussi axé sur le sabre^^.Venez donc me regarder tout en vous divertissant, merci ;)",
-      "offlineImage": ""
-    },
-    "beanki_": {
-      "id": "671255902",
-      "login": "beanki_",
-      "displayName": "Beanki_",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/6e93f32c-eb76-4337-9dcb-3fd565c2c466-profile_image-300x300.png",
-      "description": "AHAHAH, qu'est-ce que je rigole ici !! Toi aussi ? Eh bah, ça nous fait un point commun, mec ! Viens, allez, viens. Je mords pas !",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/77efe0bc-8b72-477e-b6b2-109094ade378-channel_offline_image-1920x1080.jpeg"
-    },
-    "tsubakiaishi": {
-      "id": "639491573",
-      "login": "tsubakiaishi",
-      "displayName": "tsubakiaishi",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/c87bda66-128f-4a0d-b5d5-c8dd878f11e9-profile_image-300x300.png",
-      "description": "Je suis Tsubaki et je joue a Genshin impact et d'autre jeux je peux faire jouer d'autre jeux si vous voulez ",
+    "hakuoroshin": {
+      "id": "1400601260",
+      "login": "hakuoroshin",
+      "displayName": "Hakuoroshin",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/da2ab15f-5d40-4e9a-9f88-8cd91a23841b-profile_image-300x300.png",
+      "description": "Un démon dragon qui aime les défis comme la tranquillité et qui est la pour vous divertir.",
       "offlineImage": ""
     },
     "lulufaevt": {
@@ -1509,387 +448,43 @@
       "description": "Hey, créatrice du podcast \"Dans Leur Bulle\" qui se tient les lundis ou mardis soir une fois par semaine où j'invite des gens de milieux divers et variés, je suis aussi une énorme fan de J-RPG et de jeux chill et j'adore vous en faire découvrir 💞💞Mail pro : Lulufaevt@gmail.com",
       "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/b779151e-2234-40e2-bf63-f95aebf983e9-channel_offline_image-1920x1080.png"
     },
-    "kellynavt": {
-      "id": "457111942",
-      "login": "kellynavt",
-      "displayName": "KellynaVT",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/01795763-4a08-44dc-8edb-a794d72d6f84-profile_image-300x300.png",
-      "description": "Heywo ! Moi c'est Kellyna, et bienvenue sur ma chaine! je suis une femme passionnée de jeux vidéos et de streaming, ici je partagerais ce qui me plait. J'espère que vous vous plairais ici ! ",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/1adf896c-2d95-4c70-86ce-271312a13ee3-channel_offline_image-1920x1080.jpeg"
+    "dreamia": {
+      "id": "78215421",
+      "login": "dreamia",
+      "displayName": "Dreamia",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/2be5e470-1f99-4df8-9711-5dc56b1ae78b-profile_image-300x300.png",
+      "description": "🌸 Mmmmmmmh... Booonsoiiiir les fiiillleees~ ✨ Ici la Vtubeuse la plus fraiche de ta région ! 🔥 Viens suivre mes lives chaotiques de type tunnel intankable ✨ Bisouuuuiillees~ 🩷",
+      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccd214c2-c554-4769-882b-33384084ce6e-channel_offline_image-1920x1080.png"
     },
-    "meizy_jb": {
-      "id": "177662971",
-      "login": "meizy_jb",
-      "displayName": "Meizy_jb",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/7862b816-390a-41d8-a776-8a41b2637f25-profile_image-300x300.png",
-      "description": "🌸Bienvenue dans le royaume d'Astrelys !🌸Vous trouverez principalement sur la chaine du dessin🎨, du gaming divers entre cozy, action, horreur et autres ! (je joue uniquement au feeling) Je joue un peu en solo mais surtout entre amis 🩷. Rejoins-nous pour passer de bons moments !! 🩷",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/e8f38311-6f1d-43bd-ab2d-72cb154f3305-channel_offline_image-1920x1080.png"
+    "iwakyu_": {
+      "id": "1220101552",
+      "login": "iwakyu_",
+      "displayName": "Iwakyu_",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/62b369fe-e9fb-4ff8-aac9-9e4cbe81d95b-profile_image-300x300.png",
+      "description": "Salama le gang c'est IWA la requine de la cité des abysses que des streams bien ghetto, si tu follow t'es un Sharklo mon S :)",
+      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/c35e8a70-0268-4daa-9e6c-e14b82e1c5dc-channel_offline_image-1920x1080.png"
     },
-    "lucydrackieneko": {
-      "id": "119552320",
-      "login": "lucydrackieneko",
-      "displayName": "LucyDrackieNeko",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/7a567d8b-772f-41f6-b51c-d26978e02938-profile_image-300x300.png",
-      "description": "Live fun sur des jeux funs :)",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/607c51d7-83fb-444f-bc54-b8e4d3141098-channel_offline_image-1920x1080.jpeg"
-    },
-    "gartouff": {
-      "id": "130402796",
-      "login": "gartouff",
-      "displayName": "Gartouff",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/54d09dfa-8013-4805-b274-1aaa31bfa11b-profile_image-300x300.png",
-      "description": "Un jeune Corrompu par Nurgle qui essaye de devenir un Elu.",
+    "tylou_officiel": {
+      "id": "676758267",
+      "login": "tylou_officiel",
+      "displayName": "tylou_officiel",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/121a67f0-7c4a-4dde-89a2-49b0cf70c1b0-profile_image-300x300.png",
+      "description": "salut je suis tylou une personne qui aime bien fair rire le monde et très gentil, je suis québécois et je fait des live sur minecraft en particulier mais sa peux varier pour vous satisfair.  on va samuser sa je vous le garantie woof^^ alor vener 😜",
       "offlineImage": ""
     },
-    "goodzoupe": {
-      "id": "527011460",
-      "login": "goodzoupe",
-      "displayName": "goodzoupe",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3d88b284-388c-404b-a54c-ecd3baa11dc4-profile_image-300x300.png",
-      "description": "je joue et dessine des trucs fun. venez. :)",
-      "offlineImage": ""
-    },
-    "sheryelle": {
-      "id": "557511053",
-      "login": "sheryelle",
-      "displayName": "Sheryelle",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/2b05839e-9ae9-4719-8e6c-27155d74e05e-profile_image-300x300.png",
-      "description": "3 esprits ne faisant en réalité plus qu'un. Une divinité trahie par sa famille. Une jeune elfe naïve s'étant fait berner par celle-ci et qui vit maintenant un véritable enfer. Une jeune serveuse pleine d'entrain recueillant les âmes égarées. 3 voies et, pourtant, une seule et même histoire",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/8ed1181d-2459-4870-beb5-f128e764d537-channel_offline_image-1920x1080.jpeg"
-    },
-    "chiyomii_": {
-      "id": "1616217185",
-      "login": "chiyomii_",
-      "displayName": "chiyomii_",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/c95183af-73a4-442d-a3f7-6fbfd9ddcda4-profile_image-300x300.png",
-      "description": "",
-      "offlineImage": ""
-    },
-    "peppercaat": {
-      "id": "1253892229",
-      "login": "peppercaat",
-      "displayName": "Peppercaat",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/d36be0ca-b49a-4c5d-9e0d-e4926c3c8190-profile_image-300x300.png",
-      "description": "Bonjour mes petites croquettes d'amour je suis une Vtubeuse suisse qui joue a à toute sorte de jeux en solo ou multiplayer ( Alone in the dark, lethal company,little kitty bigcity,disney dreamvalley)",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/e306c06a-07a5-4ef5-a323-41fd803c485a-channel_offline_image-1920x1080.png"
-    },
-    "suikagobeline": {
-      "id": "48926254",
-      "login": "suikagobeline",
-      "displayName": "SuikaGobeline",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/2f06d053-b57e-46a4-9711-0cd5ab7b5b51-profile_image-300x300.png",
-      "description": "🍄 Bienvenue dans le Repaire de la Gobeline !VTubeuse gobeline, passionnée de jeux vidéo et de bêtises ! Entre gaming cosy, aventures fantastiques, fous rires et chaos incontrôlable, il y en a pour tous les gobelins.Un petit refuge où partager de bons moments, sans prise de tête. ",
-      "offlineImage": ""
-    },
-    "narosaka": {
-      "id": "255269865",
-      "login": "narosaka",
-      "displayName": "Narosaka",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/99537672-9831-4735-8fd9-0442f88228fe-profile_image-300x300.png",
-      "description": "Ta dose de bonne humeur tous les jours de 20h à 00h ! Accompagnée de mon chat Fifi, je navigue à travers des jeux aussi bien cozy que spooky, en m'accordant une pause colo'react le dimanche avec vous ! Pour me contacter: narosakacontact@gmail.com",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/c60b832a-5dea-4505-ab64-0a81ae4a2910-channel_offline_image-1920x1080.png"
-    },
-    "muujinki": {
-      "id": "730690667",
-      "login": "muujinki",
-      "displayName": "Muujinki",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/b3100c70-97b0-4719-9f04-b880e9bc004a-profile_image-300x300.png",
-      "description": "Coucou, moi c'est Muujinki, mais tu peux m'appeler Mumu ! 🐰💚 Ne me vois pas comme un streamer, mais plutôt comme ton pote qui lance un live pour passer un bon moment avec toi qui a des récompenses de points de chaîne bien débiles pour pimenter les lives ! 😂",
-      "offlineImage": ""
-    },
-    "laloupissenlit": {
-      "id": "1044393170",
-      "login": "laloupissenlit",
-      "displayName": "LalouPissenlit",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/69d83b97-c534-42de-8b67-7759b16cc72a-profile_image-300x300.png",
-      "description": "🌞 Une Lynx Solaire chill, t'inquiète pas 👀 | Contact pro : lalou.games.fun@gmail.com",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/51fbf4f8-b9b7-4f2f-b31e-231901d62fbd-channel_offline_image-1920x1080.png"
-    },
-    "lyra_elle": {
-      "id": "125652942",
-      "login": "lyra_elle",
-      "displayName": "Lyra_elle",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/2166539f-f4dc-45a7-a7c0-c167254a03fb-profile_image-300x300.png",
-      "description": "Moi c'est Lyra, bakeneko échappée d'une bibliothèque oubliée. J'ai dormi des décennies au milieu des livres avant de découvrir un grimoire lumineux — un ordinateur. Depuis, j'ai transformé la bibliothèque en tanière et j'y invite des chatons. Tu es ici chez toi. Bienvenue dans La Croquette Family.",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/85a53def-6c47-4fb3-b6de-636b90da41b8-channel_offline_image-1920x1080.png"
-    },
-    "miuzera": {
-      "id": "56192848",
-      "login": "miuzera",
-      "displayName": "Miuzera",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8cba54a9-f7da-48e7-bac9-a12d3d46624f-profile_image-300x300.jpeg",
-      "description": "Je stream de tout et de rien mais Roucool de Nintendo depuis ma plus tendre enfance, fan de Zelda et Pokémon avant tout. Si tu cherches un endroit où passer du bon temps, installe toi avec un bon chocolat chaud à nos côtés et laisse toi porter par le courant ~",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/e123973b-ddc2-48e9-ab7e-00b3d096ef6d-channel_offline_image-1920x1080.jpeg"
-    },
-    "hana_momiji": {
-      "id": "104320033",
-      "login": "hana_momiji",
-      "displayName": "Hana_Momiji",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a825e7f5-9444-4055-985d-b31f37ac76c1-profile_image-300x300.png",
-      "description": "Retrouvez-moi en stream tous les Lundis, Mercredis et Vendredis ! ✉️ hanachan.vtuber@gmail.com",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/3aa2b447-f96a-4bbd-b981-1c353b7becc9-channel_offline_image-1920x1080.jpeg"
-    },
-    "abeegail__": {
-      "id": "53273374",
-      "login": "abeegail__",
-      "displayName": "abeegail__",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/4fd0f4f9-852b-4b54-b22c-fd0b6bee063a-profile_image-300x300.png",
-      "description": "🍃 ʙᴜʟʟᴇ ᴅᴇ ᴄʀᴇ́ᴀᴛɪᴠɪᴛᴇ́ ᴀᴠᴇᴄ ᴏᴘᴛɪᴏɴ ɢᴀᴍɪɴɢ. ᴊᴇ ᴊᴏᴜᴇ, ᴊ’ᴇxᴘᴇ́ʀɪᴍᴇɴᴛᴇ, ᴇᴛ ᴘᴀʀғᴏɪs ᴊᴇ ғᴀɪs ɴ’ɪᴍᴘᴏʀᴛᴇ ǫᴜᴏɪ. ᴠɪᴇɴs ᴘᴏᴜʀ ʟᴇ ᴊᴇᴜ, ʀᴇsᴛᴇ ᴘᴏᴜʀ ʟᴇ ᴍᴏᴍᴇɴᴛ🎥 ᴍᴜʟᴛɪɢᴀᴍɪɴɢ ᴀssᴜᴍᴇ́ : ʟᴜɴ - ᴍᴀʀ - ᴊᴇᴜ - ᴠᴇɴ ᴀ̀ ᴘᴀʀᴛɪʀ ᴅᴇ 17ʜ ✉️ ᴄᴏɴᴛᴀᴄᴛ ᴘʀᴏ : ᴀʙᴇᴇɢᴀɪʟ.ᴘʀᴏ@ɢᴍᴀɪʟ.ᴄᴏᴍ",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/fca145c5-a412-4bb9-835a-9ede4e87f50a-channel_offline_image-1920x1080.png"
-    },
-    "aleknms": {
-      "id": "797807943",
-      "login": "aleknms",
-      "displayName": "aleknms",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/2f341e30-b118-4bcf-b954-62727dc411ce-profile_image-300x300.png",
-      "description": "Aleknms, extraterrestre rescapé de l’explosion de sa planète, vit sur Terre en nounours aux oreilles de lapin. Porteur de souvenirs humains, il les partage avec la communauté des Rétronounours à bord d’un appareil interstellaire venu d’ailleurs. Slowrunner, il explore chaque aventure à son rythme.",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/6b62661b-9eac-4224-91b8-8d70de87a3eb-channel_offline_image-1920x1080.png"
-    },
-    "rumikari": {
-      "id": "1244159761",
-      "login": "rumikari",
-      "displayName": "Rumikari",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/98470ef4-5533-4e85-b85d-8540dfc274a7-profile_image-300x300.png",
-      "description": "🦇 VTubeuse francophone, je donne vie à une hybride Chauve-Souris ! 🦇 J'ai commencé les streams le 25 janvier 2026 et nous sommes passés Affilié le 25 juin 2026 🦇 Mes lives, c'est avant tout des jeux étranges et peu connus, un humour franchement douteux et une ambiance chill. 🦇 ",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/612e89fd-2951-4d50-b6e5-48d2cb3f9dcc-channel_offline_image-1920x1080.png"
-    },
-    "nikow95": {
-      "id": "670527699",
-      "login": "nikow95",
-      "displayName": "Nikow95",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/7cf01944-c0fb-497e-ba3d-0d27d0ff31f3-profile_image-300x300.png",
-      "description": "VtuberFR qui fait pas mal de découvertes (souvent bien en retards) de plusieurs licences, viens découvrir ou redécouvrir certains jeux avec moi !",
-      "offlineImage": ""
-    },
-    "akayastream": {
-      "id": "74393933",
-      "login": "akayastream",
-      "displayName": "AkayaStream",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/77f33d34-bc6b-46b5-a549-91ba94cce9c7-profile_image-300x300.png",
-      "description": "㊙️Stream chill, fun et un peu bordélique (mais on assume).Viens discuter, rigoler et créer du chaos avec moi 👀Promis, je mords pas… sauf exception",
-      "offlineImage": ""
-    },
-    "lyfa__": {
-      "id": "133759918",
-      "login": "lyfa__",
-      "displayName": "Lyfa__",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e0c00aa5-36d1-4c4a-aea8-9d85d44bd382-profile_image-300x300.png",
-      "description": "Tryhard & Chill - Principalement sur Marvel Rivals et à quelques occasions sur d'autres jeux plutôt cool ! ✦ contact pro : lyfaa.pro@gmail.com",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/b2643fce-bf02-4ed6-9427-3abb2112a3c3-channel_offline_image-1920x1080.png"
-    },
-    "datdamnsable": {
-      "id": "1530059596",
-      "login": "datdamnsable",
-      "displayName": "DatDamnSable",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/b0cb91c7-2396-4618-a952-a294b231612c-profile_image-300x300.png",
-      "description": "On m'appelle Dat Damn Sable parce que parfois je fais des moves de noob. Aller viens rigoler avec Sable. Tu verras c'est ambiance chill et fun ^^",
-      "offlineImage": ""
-    },
-    "frenchthetoasttlive": {
-      "id": "187524742",
-      "login": "frenchthetoasttlive",
-      "displayName": "frenchthetoasttlive",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3d93360c-2b01-46c1-b1ed-47d39889f837-profile_image-300x300.png",
-      "description": "Avez-vous déjà vu un toast qui parle ? Ben maintenant, si ! Et en plus, il stream ! 🍞🇫🇷 Path of Exile, Delta Force et multigaming. On farm, on rage, on rigole. Discord FTT, TikTok @frenchthetoastlive et tout le reste sur 👉 frenchthetoast.fr Envie de te faire beurrer la tranche ? Follow !",
-      "offlineImage": ""
-    },
-    "donjonsetflacons": {
-      "id": "108856555",
-      "login": "donjonsetflacons",
-      "displayName": "DonjonsetFlacons",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/0f800930-255b-4a5c-8afb-c26bd3d7a72d-profile_image-300x300.png",
-      "description": "Au sein d'internet, existe un lieu mystérieux, en poussant la porte de ce curieux donjon vous découvrez un gobelin. Ce gobelin s'appelle SKWIG ! Il est en l'absence de son maître le gardien des lieux, en attendant qu'il revienne il tentera de distraire les aventuriers par tous les moyens !",
-      "offlineImage": ""
-    },
-    "yuann_art": {
-      "id": "411014391",
-      "login": "yuann_art",
-      "displayName": "Yuann_art",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/eaf04d80-56fe-4d5a-9a33-dd04e440f814-profile_image-300x300.png",
-      "description": "🎨 VTuber & artiste ! Je stream des dessins et des illustrations de temps en temps. Rejoins-moi pour discuter et créer ensemble ! ✨🖌️",
-      "offlineImage": ""
-    },
-    "keola": {
-      "id": "823354819",
-      "login": "keola",
-      "displayName": "Keola",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/c612a125-17ab-4e39-b13f-58c678731f82-profile_image-300x300.png",
-      "description": "🍎 Vtubeuse FR, Panda roux 🍏 J'ai la particularité d'être muette, ce qui explique pourquoi vous ne m'entendrez pas, les seules personnes qui parlent sur mon live sont mes amis avec qui je joue. N'hésitez pas à planter votre tente dans cette petite safe place ✉️Contact pro : kumaneko.keola@gmail.com",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/8568f404-a124-40b6-8048-e5002802ca3b-channel_offline_image-1920x1080.png"
-    },
-    "athemosvt": {
-      "id": "89971333",
-      "login": "athemosvt",
-      "displayName": "AthemosVT",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/aa04ef48-5222-40df-83e7-ada5af1f4f0c-profile_image-300x300.png",
-      "description": "VTuber FR | MaineCoon😺. Bienvenue dans mon Royaume!☀️. Ici on joue, on chill, on discute et on partage de la bienveillance🌿.☕ Installe-toi, prends un café. Peut-être que nos chemins étaient destinés à se croiser ✨.🕒 Lives : du lundi au vendredi à 10h.✉️ Contact pro : athemostwitch@gmail.com",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/958044bb-1d70-4945-b319-82523cfc12e0-channel_offline_image-1920x1080.png"
-    },
-    "siirho": {
-      "id": "769453792",
-      "login": "siirho",
-      "displayName": "Siirho",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/2e1f9f76-9647-4444-907a-a21aa865f6ea-profile_image-300x300.png",
-      "description": "Bonjour à vous et bienvenue ! Gestionnaire d'un bar à dragons (un bar à chat mais avec des dragons), je fais de tout et n'importe quoi (surtout n'importe quoi ^^) mais toujours avec le sourire ! Et également rédacteur pour Otakonseil !",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/833904dd-2643-4373-8b64-89751039a3a0-channel_offline_image-1920x1080.png"
-    },
-    "kaelerion": {
-      "id": "153077479",
-      "login": "kaelerion",
-      "displayName": "Kaelerion",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/c21d51a5-6a90-4199-bbcc-2842c04fa0c8-profile_image-300x300.png",
-      "description": "Vtuber Francophone , League of legend , GuildWars 2 , Pokémon , et bien d'autre jeux Contact : kaelerionvtpro@gmail.com  ps : je ne Mord pas !! ",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/453ebcbf-334f-424f-b7b8-077021c2471d-channel_offline_image-1920x1080.png"
-    },
-    "nayulina": {
-      "id": "42318430",
-      "login": "nayulina",
-      "displayName": "Nayulina",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9d122e7a-7170-40af-ab9d-d385e4251b88-profile_image-300x300.png",
-      "description": "",
-      "offlineImage": ""
-    },
-    "yukurowa": {
-      "id": "456431800",
-      "login": "yukurowa",
-      "displayName": "Yukurowa",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/75d42b9d-a223-420c-9470-c26ab13de808-profile_image-300x300.png",
-      "description": "Une folle qui stream quand elle peut ! Je stream souvent le matin de 9h à 12h ! Objectif de l'année sur : Road to master 2026 ( main mercy / junkrat / echo / anran )",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/08d66229-bae9-4e8e-ac81-e0060f08f38c-channel_offline_image-1920x1080.png"
-    },
-    "aikamorii": {
-      "id": "45961015",
-      "login": "aikamorii",
-      "displayName": "AikaMorii",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3e4f2914-a080-4e0d-9803-72048540dabe-profile_image-300x300.png",
-      "description": "ღ Une tanuki, Passionnée des idoles, Venez pour de la joie et de la bonne humeur ( et un peu de rage ) ♥ Multigaming et Gambling Addict ( Gasha et + )",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/432bc8b0-c135-49e5-bcad-70453fc4ab06-channel_offline_image-1920x1080.png"
-    },
-    "hagosan": {
-      "id": "52907841",
-      "login": "hagosan",
-      "displayName": "Hagosan",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec8488c3-09e4-4a21-b527-53a04251bda5-profile_image-300x300.png",
-      "description": "🌻​ Je dessine rarement, je joue beaucoup, je brainfart tout le temps 🌻​                                                                                                           ❕ !commandes !lurk !wishlist !gameinfos 📧 ​Mail pro : purple.hagosan@gmail.com",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/cd497470-ffb3-4a91-9ad4-4f9b2ee6931a-channel_offline_image-1920x1080.jpeg"
-    },
-    "serah_akashi": {
-      "id": "164766572",
-      "login": "serah_akashi",
-      "displayName": "Serah_Akashi",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/78c20af2-9b0e-484e-ad94-b2346053b968-profile_image-300x300.jpeg",
-      "description": "",
-      "offlineImage": ""
-    },
-    "tsutsunart": {
-      "id": "60628411",
-      "login": "tsutsunart",
-      "displayName": "TsuTsunArt",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/fc3f7781-0756-4a21-a2b9-dccd5af2f648-profile_image-300x300.png",
-      "description": "Chaine de stream furry, ont dessine et ont joue, l'important c'est de chill ^^ face tracking &gt;&gt; Ipad pro 12 avec Ifacial mocapavatar part &gt; The jinx it (type furgon) face tracking fait par moi meme tracking main &gt; leap motion",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/c05e9f48-715a-4731-b2a4-fac08e51e9c8-channel_offline_image-1920x1080.png"
-    },
-    "ninsufr": {
-      "id": "490524776",
-      "login": "ninsufr",
-      "displayName": "NinsuFR",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/85e7ff00-24d9-4129-aa3d-856ce0163a22-profile_image-300x300.png",
-      "description": "Ici on aime le challenge et le greed ! accompagné de ma mascotte Loki, la bienveillance est de mise ! En live à 10h00 ou 20h00. L'emploi du temps dispo en bio !! mail pro: ninsufrvod@gmail.com",
-      "offlineImage": ""
-    },
-    "pnidare": {
-      "id": "155490970",
-      "login": "pnidare",
-      "displayName": "pnidare",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/02058d66-9ab5-453f-a3f8-9e5f3e9106e5-profile_image-300x300.png",
-      "description": "jeune être vivent sur cette terre. ",
-      "offlineImage": ""
-    },
-    "sensei_shaihu": {
-      "id": "103359190",
-      "login": "sensei_shaihu",
-      "displayName": "sensei_shaihu",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/6c8a02f5-fe9a-4de6-8c26-2ddc4ef4fe36-profile_image-300x300.png",
-      "description": "⚔️ Bienvenue chez Sensei_Shaihu !🎮 WoW Forever, Diablo IV, Aion 2, Soulframe et d'autres aventures.🏯 Gaming, détente, partage et bonne humeur.📅 Lives du lundi au dimanche, horaires flexibles.💙 Rejoins le dojo et partage l'aventure avec nous !",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/cc7d779f-1f2c-406e-acca-79d933425973-channel_offline_image-1920x1080.png"
-    },
-    "nixy_vt": {
-      "id": "1244689869",
-      "login": "nixy_vt",
-      "displayName": "nixy_vt",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/ca1d005f-eec6-4d31-9122-dea6459de1a9-profile_image-300x300.png",
-      "description": "Je fais un peu n'importe quoi, mais c'est chill ici | @Nixy.vt@gmail.com",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/0e61b953-ccda-4211-afb4-5a41bbc2436c-channel_offline_image-1920x1080.jpeg"
-    },
-    "myscha_": {
-      "id": "118919306",
-      "login": "myscha_",
-      "displayName": "Myscha_",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/fbf54638-93df-4c31-8c43-3db36680ec49-profile_image-300x300.png",
-      "description": "Artisane bijoutière & ex-maman des streamers sur FFXIV, je sculpte des bijoux en live à l’établi ✨Mythes, artisanat et discussions en journée. Retrouve-moi principalement les mardis et les jeudis à partir de 11h ! Mini-jeu wordle durant la pause de 13h à 14h avec le tchat.",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/575e6ece-3c3c-4d64-852b-ac2bc02bcfe7-channel_offline_image-1920x1080.png"
-    },
-    "kamicie": {
-      "id": "1250485349",
-      "login": "kamicie",
-      "displayName": "KamiCie",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/fd11c8a9-0fe0-4f9a-bdab-795b975a5d56-profile_image-300x300.png",
-      "description": "Hello à tous ! Ici un lion totalement banal qui est là pour vous divertir et s'amuser ! (sachez que l'avatar actuel est temporaire) Alors n'hésitez pas à vous installer dans la tanière du lion gamer !",
-      "offlineImage": ""
-    },
-    "yumi64_": {
-      "id": "160536345",
-      "login": "yumi64_",
-      "displayName": "yumi64_",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1a675b6e-e1c6-4912-a33d-3586addbcf17-profile_image-300x300.png",
-      "description": "[trans she/her] stream pour passer un bon moment :3",
-      "offlineImage": ""
-    },
-    "aelestyah": {
-      "id": "269003847",
-      "login": "aelestyah",
-      "displayName": "aelestyah",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/81e7300a-cb86-4fac-b832-3e3246605c46-profile_image-300x300.png",
-      "description": "1000000 ans d'amour pour le dark fantasy, sinon je suis artiste freelance",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0c99fbf-7261-4c83-9ae5-87e123e9293e-channel_offline_image-1920x1080.jpeg"
-    },
-    "zaitendo": {
-      "id": "98023280",
-      "login": "zaitendo",
-      "displayName": "ZaiTendo",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/6ac46931-bee9-460f-afc4-34ad5f0bcd26-profile_image-300x300.png",
-      "description": "Black Hole VTuber",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/1002206c-3bab-45f7-b151-de9ddfef655a-channel_offline_image-1920x1080.png"
-    },
-    "chipstem": {
-      "id": "206926048",
-      "login": "chipstem",
-      "displayName": "Chipstem",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/92030214-de23-4bb0-b85b-27170ed5a471-profile_image-300x300.png",
-      "description": "Une ambiance plus chaotique que ma DA. ||| Mail pro : chipstemtv@gmail.com ",
-      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/6b053819-49e9-4cc2-a794-54c0d83107fe-channel_offline_image-1920x1080.png"
-    },
-    "raptaryia": {
-      "id": "27369263",
-      "login": "raptaryia",
-      "displayName": "raptaryia",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/dc208205-f3d7-427a-a6a8-6fed420b912c-profile_image-300x300.png",
-      "description": "🎨 Raptar/Raptarya | Art & Gaming 🎮Je suis une artiste passionnée qui dessine en live et joue à des jeux vidéo, surtout Resident Evil 🧟‍♀️. Ici, c'est bienveillance, fun et zéro tolérance pour la haine (pas de racisme, homophobie ni violence). Rejoins l’aventure ! 💜Avatar réalisé par hiro_nique",
-      "offlineImage": ""
-    },
-    "beecelt": {
-      "id": "1320436427",
-      "login": "beecelt",
-      "displayName": "BeeCELT",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/b2410190-627d-4934-b6f6-92c1571100bb-profile_image-300x300.png",
-      "description": "Le plaisir de partager des gameplays. @BeeCELT sur tout les réseaux sociaux. En stream: Mardi matin / Jeudi matin / aussi à d'autres moments, mais ça reste une surprise aussi pour moi.",
-      "offlineImage": ""
+    "yodhab": {
+      "id": "464143806",
+      "login": "yodhab",
+      "displayName": "YodHab",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3d3a7d2e-2a32-4efc-969e-e87647287e09-profile_image-300x300.png",
+      "description": "Votre Streamer Vtubeur du tonnerre !!! On vise encore plus loin, toujours plus haut, toujours plus fort !!! Rejoins la communauté Lightning !!!",
+      "offlineImage": "https://static-cdn.jtvnw.net/jtv_user_pictures/75382b63-55ec-4561-bc90-c1c4ad4e9590-channel_offline_image-1920x1080.png"
     }
   },
   "coverage": {
     "language": "fr",
-    "scanned": 2222,
-    "pages": 28,
+    "scanned": 1077,
+    "pages": 13,
     "complete": true,
     "method": "declared-tags",
     "tags": [
